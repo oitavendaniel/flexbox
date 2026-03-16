@@ -1,0 +1,75 @@
+.container{
+    background-color: rgb(0, 255, 238);
+    height: 300px;
+    
+    /* ITENS DO SLIDE 3 */
+
+    display: flex;
+
+    /* ITENS DO SLIDE 3 */
+
+    /* ITENS DOS SLIDES 5 E 6 */
+   
+    /* flex-direction: row; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+    
+    /* ITENS DOS SLIDES 5 E 6 */
+
+    /* ITENS DO SLIDE 7 */
+
+    /* justify-content: flex-start; */
+    /* justify-content: flex-end; */
+    /* justify-content: center; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* align-items: stretch; */
+    /* align-items: flex-end; */
+    /* align-items: flex-start; */
+    /* align-items: center; */
+    
+    /* ITENS DO SLIDE 7 */
+
+    /* ITENS DO SLIDE 8 */
+    
+    
+    /* flex-wrap: nowrap; */
+}
+
+h1 {
+    text-align: center;
+}
+
+/* SLIDE 8 */
+.container2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.caixa2{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 300px;
+    height: 200px;
+    background: #FF0080;
+    color: white;
+
+}
+.caixa{
+    width: 100px;
+    height: 50px;
+    background-color: rgb(236, 205, 253);
+    margin: 10px;
+    color: black;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
